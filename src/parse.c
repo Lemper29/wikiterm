@@ -3,7 +3,7 @@
 #include "parse.h"
 #include "cJSON.h"
 #include <curl/curl.h>
-#include <curl/easy.h>
+#include <curl/easy.h> 
 #include <string.h>
 
 char *parse_extract(const char *value)
